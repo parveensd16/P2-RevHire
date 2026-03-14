@@ -1,0 +1,633 @@
+2026-02-27 20:53:40.889 [main] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 20:53:41.078 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 20:53:41.578 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 15872 (C:\Users\LENOVO\revhire\target\classes started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-27 20:53:41.593 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-27 20:53:41.595 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-27 20:53:45.883 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 4.796 seconds (JVM running for 6.255)
+2026-02-27 20:53:45.888 [restartedMain] INFO  com.revhire.RevHireApplication - RevHire Application Started Successfully!
+2026-02-27 22:05:32.515 [main] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 22:05:32.720 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 22:05:33.267 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 16940 (C:\Users\LENOVO\revhire\target\classes started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-27 22:05:33.279 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-27 22:05:33.280 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-27 22:05:37.631 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 4.901 seconds (JVM running for 6.272)
+2026-02-27 22:05:37.636 [restartedMain] INFO  com.revhire.RevHireApplication - RevHire Application Started Successfully!
+2026-02-27 22:15:32.252 [main] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 22:15:32.371 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 22:15:32.660 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 16272 (C:\Users\LENOVO\revhire\target\classes started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-27 22:15:32.668 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-27 22:15:32.670 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-27 22:15:35.616 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 3.237 seconds (JVM running for 4.173)
+2026-02-27 22:15:35.619 [restartedMain] INFO  com.revhire.RevHireApplication - RevHire Application Started Successfully!
+2026-02-27 22:25:25.736 [main] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 22:25:25.874 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 22:25:26.210 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 5168 (C:\Users\LENOVO\revhire\target\classes started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-27 22:25:26.219 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-27 22:25:26.220 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-27 22:25:29.375 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 3.493 seconds (JVM running for 4.48)
+2026-02-27 22:25:29.378 [restartedMain] INFO  com.revhire.RevHireApplication - RevHire Application Started Successfully!
+2026-02-27 22:31:49.334 [main] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 22:31:49.494 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHire Application...
+2026-02-27 22:31:49.873 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 2476 (C:\Users\LENOVO\revhire\target\classes started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-27 22:31:49.895 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-27 22:31:49.897 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-27 22:31:53.209 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 3.707 seconds (JVM running for 4.989)
+2026-02-27 22:31:53.212 [restartedMain] INFO  com.revhire.RevHireApplication - RevHire Application Started Successfully!
+2026-02-27 23:24:24.687 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 3776 (C:\Users\LENOVO\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-27 23:24:24.695 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-27 23:24:24.697 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-27 23:24:30.547 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.313 seconds (JVM running for 7.558)
+2026-02-27 23:39:27.191 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 10444 (C:\Users\LENOVO\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-27 23:39:27.197 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-27 23:39:27.199 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-27 23:39:33.001 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.216 seconds (JVM running for 7.511)
+2026-02-27 23:53:23.695 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 10364 (C:\Users\LENOVO\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-27 23:53:23.699 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-27 23:53:23.703 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-27 23:53:29.280 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.985 seconds (JVM running for 7.214)
+2026-02-28 11:25:42.974 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 5216 (C:\Users\LENOVO\revhire\target\classes started by LENOVO in C:\Users\LENOVO\revhire)
+2026-02-28 11:25:42.984 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 11:25:42.985 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 11:25:49.238 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.659 seconds (JVM running for 7.894)
+2026-02-28 13:26:03.400 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 5256 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-02-28 13:26:03.409 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 13:26:03.416 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 13:26:17.575 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 15640 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-02-28 13:26:17.587 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 13:26:17.590 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 13:26:26.075 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.344 seconds (JVM running for 11.602)
+2026-02-28 13:45:27.673 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 11792 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-02-28 13:45:27.990 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 13:45:27.992 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 13:45:34.223 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.149 seconds (JVM running for 8.457)
+2026-02-28 13:54:54.251 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 1804 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 13:54:54.257 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 13:54:54.259 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 13:54:59.211 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.395 seconds (JVM running for 6.602)
+2026-02-28 14:01:06.353 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 16988 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 14:01:06.358 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 14:01:06.360 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 14:01:11.591 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.641 seconds (JVM running for 6.912)
+2026-02-28 14:10:03.948 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 156 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-02-28 14:10:03.958 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 14:10:03.960 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 14:25:00.322 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 548 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-02-28 14:25:00.329 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 14:25:00.331 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 14:25:04.672 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 4.63 seconds (JVM running for 5.409)
+2026-02-28 14:26:59.528 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 1892 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-02-28 14:26:59.538 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 14:26:59.540 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 14:27:03.255 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 4.011 seconds (JVM running for 4.807)
+2026-02-28 14:46:12.821 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 9504 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 14:46:12.828 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 14:46:12.830 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 14:47:29.792 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 10808 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-02-28 14:47:29.799 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 14:47:29.802 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 14:53:23.545 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 13248 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 14:53:23.550 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 14:53:23.553 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 17:07:55.992 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25 on Vyshnavi24 with PID 5580 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-02-28 17:07:56.005 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 17:07:56.007 [restartedMain] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 17:10:31.755 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 13040 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 17:10:31.768 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 17:10:31.771 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 17:12:52.886 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 1840 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 17:12:52.891 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 17:12:52.894 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 17:12:58.625 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.202 seconds (JVM running for 7.601)
+2026-02-28 17:27:07.365 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 17892 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 17:27:07.372 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 17:27:07.374 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 18:52:26.877 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 12120 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 18:52:26.883 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 18:52:26.886 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 18:52:32.920 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.505 seconds (JVM running for 7.886)
+2026-02-28 19:24:00.478 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 13360 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 19:24:00.485 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 19:24:00.487 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 19:24:06.331 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.3 seconds (JVM running for 7.611)
+2026-02-28 19:37:40.212 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 14060 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 19:37:40.223 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 19:37:40.225 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 19:37:51.513 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 11.816 seconds (JVM running for 13.191)
+2026-02-28 19:47:40.267 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 13756 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 19:47:40.276 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 19:47:40.278 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 19:47:46.531 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.677 seconds (JVM running for 8.132)
+2026-02-28 20:10:16.011 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25.0.2 on Vyshnavi24 with PID 15372 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 20:10:16.016 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 20:10:16.018 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 20:10:27.254 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 11.738 seconds (JVM running for 13.427)
+2026-02-28 20:17:16.648 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 1484 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 20:17:16.655 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 20:17:16.658 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 20:17:26.855 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 10.646 seconds (JVM running for 11.96)
+2026-02-28 20:19:20.203 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 15936 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-02-28 20:19:20.211 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-02-28 20:19:20.213 [main] INFO  com.revhire.RevHireApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-28 20:19:26.222 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.478 seconds (JVM running for 7.788)
+2026-03-01 10:04:28.795 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25.0.2 on Vyshnavi24 with PID 8108 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 10:04:28.802 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 10:04:28.805 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 12:24:27.988 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 9300 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-01 12:24:27.994 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 12:24:27.997 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 12:27:12.033 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 3884 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 12:27:12.039 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 12:27:12.042 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 12:31:35.841 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 9708 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 12:31:35.850 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 12:31:35.852 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 12:31:42.946 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.525 seconds (JVM running for 8.809)
+2026-03-01 12:38:05.832 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 9676 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 12:38:05.839 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 12:38:05.841 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 12:38:19.804 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 14.414 seconds (JVM running for 15.586)
+2026-03-01 12:48:10.616 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 2204 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 12:48:10.624 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 12:48:10.627 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 12:48:16.978 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.778 seconds (JVM running for 8.012)
+2026-03-01 13:05:13.138 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 12808 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 13:05:13.147 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 13:05:13.149 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 13:05:21.408 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.748 seconds (JVM running for 10.063)
+2026-03-01 13:31:57.040 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 12812 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 13:31:57.051 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 13:31:57.054 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 13:32:05.068 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.494 seconds (JVM running for 9.827)
+2026-03-01 15:06:21.284 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 6056 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 15:06:21.289 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 15:06:21.291 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 15:06:29.050 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.256 seconds (JVM running for 9.498)
+2026-03-01 16:06:26.391 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 1972 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 16:06:26.400 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 16:06:26.402 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "h2"
+2026-03-01 16:06:36.304 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 10.439 seconds (JVM running for 12.186)
+2026-03-01 16:13:38.319 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 4632 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-01 16:13:38.324 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 16:13:38.326 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 16:13:46.919 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.946 seconds (JVM running for 10.005)
+2026-03-01 16:36:07.749 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 9740 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 16:36:07.760 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 16:36:07.762 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 16:50:29.913 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 11312 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 16:50:29.926 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 16:50:29.931 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 17:27:58.414 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 9804 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 17:27:58.424 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 17:27:58.429 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 18:05:24.818 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 12548 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 18:05:24.826 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 18:05:24.831 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 18:07:01.516 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 2304 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 18:07:01.523 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 18:07:01.529 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 18:07:32.176 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 7892 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 18:07:32.185 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 18:07:32.189 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 18:10:48.264 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 11632 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 18:10:48.286 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 18:10:48.288 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 18:15:20.774 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 14900 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 18:15:20.783 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 18:15:20.786 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 18:15:27.496 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.157 seconds (JVM running for 8.476)
+2026-03-01 18:17:31.562 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 15756 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 18:17:31.567 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 18:17:31.570 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 18:17:38.073 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.939 seconds (JVM running for 8.045)
+2026-03-01 19:29:56.772 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 14620 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-01 19:29:56.778 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 19:29:56.781 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 19:30:06.736 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 10.543 seconds (JVM running for 11.889)
+2026-03-01 19:44:52.737 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 12524 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-01 19:44:52.762 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-01 19:44:52.764 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-01 19:45:07.342 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 15.142 seconds (JVM running for 16.389)
+2026-03-02 09:39:57.206 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 16332 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 09:39:57.211 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 09:39:57.213 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 09:40:07.780 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 11.019 seconds (JVM running for 12.18)
+2026-03-02 09:59:50.409 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 4808 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 09:59:50.414 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 09:59:50.417 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 09:59:59.019 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.05 seconds (JVM running for 10.177)
+2026-03-02 10:23:49.279 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 16300 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 10:23:49.286 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 10:23:49.287 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 10:23:56.632 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.816 seconds (JVM running for 9.192)
+2026-03-02 10:35:05.011 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 5976 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 10:35:05.019 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 10:35:05.020 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 10:35:10.721 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.055 seconds (JVM running for 7.196)
+2026-03-02 10:40:50.674 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 4584 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 10:40:50.679 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 10:40:50.681 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 10:40:55.780 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.419 seconds (JVM running for 6.29)
+2026-03-02 10:56:49.503 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 12472 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 10:56:49.511 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 10:56:49.513 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 10:56:54.625 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.429 seconds (JVM running for 6.307)
+2026-03-02 11:09:41.451 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 10460 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 11:09:41.459 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:09:41.462 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:09:46.593 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.45 seconds (JVM running for 6.317)
+2026-03-02 11:12:23.507 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 4388 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 11:12:23.536 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:12:23.537 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:12:30.908 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.904 seconds (JVM running for 9.223)
+2026-03-02 11:15:17.992 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 17184 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 11:15:18.007 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:15:18.008 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:15:25.718 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.341 seconds (JVM running for 9.619)
+2026-03-02 11:26:50.096 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 5336 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 11:26:50.104 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:26:50.107 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:26:57.444 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.81 seconds (JVM running for 9.057)
+2026-03-02 11:30:16.530 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 14412 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 11:30:16.536 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:30:16.538 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:30:24.090 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.038 seconds (JVM running for 9.299)
+2026-03-02 11:31:49.821 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 16912 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 11:31:49.831 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:31:49.837 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:32:02.756 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 13.458 seconds (JVM running for 14.768)
+2026-03-02 11:37:26.991 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 10480 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 11:37:27.023 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:37:27.026 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:37:34.891 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.467 seconds (JVM running for 9.843)
+2026-03-02 11:50:09.199 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 1056 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 11:50:09.205 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:50:09.208 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:50:14.343 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.459 seconds (JVM running for 6.338)
+2026-03-02 11:59:07.723 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 10420 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 11:59:07.730 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 11:59:07.732 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 11:59:14.944 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.658 seconds (JVM running for 8.918)
+2026-03-02 15:07:45.711 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 9516 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 15:07:45.719 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 15:07:45.721 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 15:07:53.068 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.818 seconds (JVM running for 9.259)
+2026-03-02 15:12:50.672 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 7424 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 15:12:50.678 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 15:12:50.679 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 15:12:59.041 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.678 seconds (JVM running for 9.563)
+2026-03-02 15:22:28.473 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 5728 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 15:22:28.479 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 15:22:28.481 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 15:22:34.488 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.322 seconds (JVM running for 7.268)
+2026-03-02 15:40:09.709 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 14772 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 15:40:09.717 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 15:40:09.719 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 15:40:15.634 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.304 seconds (JVM running for 7.3)
+2026-03-02 16:53:10.979 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 7520 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 16:53:10.985 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 16:53:10.988 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 16:53:16.882 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.256 seconds (JVM running for 7.487)
+2026-03-02 17:03:20.521 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 2360 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 17:03:20.546 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 17:03:20.549 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 17:03:28.249 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.255 seconds (JVM running for 9.58)
+2026-03-02 17:10:30.768 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 4908 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 17:10:30.781 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 17:10:30.783 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 17:10:38.355 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.04 seconds (JVM running for 9.348)
+2026-03-02 17:13:55.552 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 11896 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 17:13:55.556 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 17:13:55.559 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 17:14:00.809 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.559 seconds (JVM running for 6.498)
+2026-03-02 17:16:51.933 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 6720 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 17:16:51.945 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 17:16:51.947 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 17:16:59.766 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.304 seconds (JVM running for 9.615)
+2026-03-02 17:38:43.389 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 4112 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 17:38:43.407 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 17:38:43.415 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 17:38:51.069 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.144 seconds (JVM running for 9.379)
+2026-03-02 17:56:20.995 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 7876 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 17:56:21.008 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 17:56:21.011 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 17:56:28.509 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.978 seconds (JVM running for 9.334)
+2026-03-02 18:20:52.236 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 13228 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 18:20:52.242 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 18:20:52.245 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 18:20:57.940 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.091 seconds (JVM running for 7.05)
+2026-03-02 18:47:22.543 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 11808 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 18:47:22.552 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 18:47:22.555 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 18:47:27.745 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.548 seconds (JVM running for 6.516)
+2026-03-02 18:52:17.962 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 15684 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 18:52:17.968 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 18:52:17.970 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 18:52:22.681 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.012 seconds (JVM running for 5.809)
+2026-03-02 19:04:06.902 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 8728 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 19:04:06.908 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 19:04:06.910 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 19:04:11.645 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.032 seconds (JVM running for 5.812)
+2026-03-02 19:23:34.167 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 15752 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 19:23:34.176 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 19:23:34.178 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 19:23:41.715 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.983 seconds (JVM running for 9.166)
+2026-03-02 19:30:14.424 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 14792 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 19:30:14.429 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 19:30:14.431 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 19:30:19.345 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.239 seconds (JVM running for 6.095)
+2026-03-02 19:48:05.805 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 11348 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 19:48:05.811 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 19:48:05.814 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 19:48:12.656 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.284 seconds (JVM running for 8.438)
+2026-03-02 20:18:07.254 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 3012 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 20:18:07.260 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 20:18:07.264 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 20:18:14.964 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.189 seconds (JVM running for 9.442)
+2026-03-02 20:28:54.462 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 3016 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 20:28:54.482 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 20:28:54.485 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 20:29:01.984 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.005 seconds (JVM running for 9.323)
+2026-03-02 20:36:18.304 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 15004 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 20:36:18.312 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 20:36:18.314 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 20:36:26.136 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.29 seconds (JVM running for 9.614)
+2026-03-02 21:21:13.209 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 14496 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 21:21:13.225 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 21:21:13.229 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 21:21:31.346 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 19.131 seconds (JVM running for 23.482)
+2026-03-02 21:32:10.294 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 18732 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 21:32:10.300 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 21:32:10.301 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 21:32:18.673 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.853 seconds (JVM running for 10.416)
+2026-03-02 21:33:01.721 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 20256 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 21:33:01.725 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 21:33:01.726 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 21:33:08.051 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.744 seconds (JVM running for 8.148)
+2026-03-02 23:02:52.223 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 14148 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-02 23:02:52.234 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 23:02:52.237 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 23:02:58.116 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.271 seconds (JVM running for 7.338)
+2026-03-02 23:08:26.660 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 15668 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 23:08:26.666 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 23:08:26.668 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 23:08:34.238 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.055 seconds (JVM running for 9.268)
+2026-03-02 23:28:49.294 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 12088 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 23:28:49.302 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 23:28:49.304 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 23:28:56.140 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.257 seconds (JVM running for 8.452)
+2026-03-02 23:41:44.845 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 1924 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 23:41:44.852 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 23:41:44.854 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 23:41:54.038 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.615 seconds (JVM running for 10.833)
+2026-03-02 23:46:06.072 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 10172 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-02 23:46:06.081 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-02 23:46:06.083 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-02 23:46:15.155 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.683 seconds (JVM running for 11.483)
+2026-03-03 09:47:59.606 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 8792 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 09:47:59.614 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 09:47:59.616 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 09:48:13.643 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 14.461 seconds (JVM running for 15.737)
+2026-03-03 09:56:39.676 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 17224 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-03 09:56:39.688 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 09:56:39.690 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 09:56:49.559 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 10.379 seconds (JVM running for 11.693)
+2026-03-03 10:05:03.576 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 25 on Vyshnavi24 with PID 21516 (C:\projects\revhire\target\revhire-1.0.0.jar started by LENOVO in C:\projects\revhire)
+2026-03-03 10:05:03.660 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 10:05:03.667 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 10:05:38.164 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 35.825 seconds (JVM running for 39.161)
+2026-03-03 10:28:16.196 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 14944 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 10:28:16.200 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 10:28:16.200 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 10:28:25.351 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.664 seconds (JVM running for 11.402)
+2026-03-03 10:33:05.092 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 14944 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 10:33:05.093 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 10:33:05.093 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 10:33:11.308 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 14944 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 10:33:11.309 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 10:33:11.309 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 10:33:14.675 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 3.528 seconds (JVM running for 300.725)
+2026-03-03 10:33:34.397 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 19248 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 10:33:34.402 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 10:33:34.403 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 10:33:40.662 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.671 seconds (JVM running for 7.936)
+2026-03-03 10:42:32.428 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 21008 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 10:42:32.436 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 10:42:32.436 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 10:42:40.757 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.863 seconds (JVM running for 10.197)
+2026-03-03 10:52:25.527 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 13908 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 10:52:25.532 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 10:52:25.533 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 10:52:32.182 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.104 seconds (JVM running for 8.492)
+2026-03-03 11:01:19.376 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 9836 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 11:01:19.381 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 11:01:19.383 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 11:01:26.389 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.509 seconds (JVM running for 8.803)
+2026-03-03 11:04:50.081 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 15600 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 11:04:50.085 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 11:04:50.087 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 11:04:56.752 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.119 seconds (JVM running for 8.73)
+2026-03-03 11:40:35.602 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 15396 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 11:40:35.609 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 11:40:35.612 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 11:40:47.784 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 12.652 seconds (JVM running for 14.023)
+2026-03-03 11:47:47.410 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 7116 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 11:47:47.417 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 11:47:47.417 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 11:47:55.909 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.03 seconds (JVM running for 10.658)
+2026-03-03 11:50:52.785 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 16224 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 11:50:52.790 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 11:50:52.790 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 11:51:00.746 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.419 seconds (JVM running for 9.795)
+2026-03-03 12:12:32.624 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 16224 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:12:32.627 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:12:32.627 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:12:38.978 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.682 seconds (JVM running for 1308.028)
+2026-03-03 12:12:43.569 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 16224 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:12:43.592 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:12:43.592 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:12:49.329 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.319 seconds (JVM running for 1318.379)
+2026-03-03 12:15:11.127 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 17436 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:15:11.131 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:15:11.136 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:15:21.974 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 11.482 seconds (JVM running for 13.344)
+2026-03-03 12:44:43.593 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 9568 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:44:43.599 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:44:43.600 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:44:50.373 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.37 seconds (JVM running for 8.811)
+2026-03-03 12:46:00.748 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 9568 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:46:00.749 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:46:00.749 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:46:06.205 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.571 seconds (JVM running for 84.643)
+2026-03-03 12:46:07.712 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 9568 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:46:07.713 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:46:07.713 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:46:09.944 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 2.277 seconds (JVM running for 88.381)
+2026-03-03 12:47:13.867 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 3044 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:47:13.871 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:47:13.872 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:47:20.073 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.628 seconds (JVM running for 8.08)
+2026-03-03 12:48:34.563 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 3044 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:48:34.564 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:48:34.564 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:48:36.920 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 2.517 seconds (JVM running for 84.927)
+2026-03-03 12:48:39.894 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 3044 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:48:39.895 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:48:39.896 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:48:42.640 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 2.89 seconds (JVM running for 90.648)
+2026-03-03 12:49:09.998 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 6276 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:49:10.003 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:49:10.004 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:49:15.934 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.331 seconds (JVM running for 7.497)
+2026-03-03 12:55:19.984 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 3508 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:55:19.988 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:55:19.988 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:55:26.077 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.532 seconds (JVM running for 8.163)
+2026-03-03 12:58:19.379 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 12140 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 12:58:19.383 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 12:58:19.383 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 12:58:26.165 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.182 seconds (JVM running for 8.294)
+2026-03-03 13:02:04.732 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 16076 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 13:02:04.737 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 13:02:04.738 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 13:02:11.058 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.708 seconds (JVM running for 7.768)
+2026-03-03 13:06:35.509 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 5496 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 13:06:35.512 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 13:06:35.512 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 13:06:40.948 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.826 seconds (JVM running for 6.93)
+2026-03-03 13:20:35.135 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 15944 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 13:20:35.140 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 13:20:35.140 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 13:20:41.429 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.713 seconds (JVM running for 8.186)
+2026-03-03 13:35:24.063 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 19628 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 13:35:24.069 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 13:35:24.071 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 13:35:33.713 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 10.19 seconds (JVM running for 11.899)
+2026-03-03 13:37:33.917 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 16328 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 13:37:33.923 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 13:37:33.925 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 13:37:40.078 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.579 seconds (JVM running for 7.858)
+2026-03-03 13:48:39.471 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 22224 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 13:48:39.476 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 13:48:39.478 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 13:48:47.138 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.11 seconds (JVM running for 9.556)
+2026-03-03 14:00:55.697 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 19044 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:00:55.702 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:00:55.703 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:01:03.465 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.188 seconds (JVM running for 9.572)
+2026-03-03 14:02:33.450 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 3764 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:02:33.454 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:02:33.454 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:02:39.446 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.408 seconds (JVM running for 7.644)
+2026-03-03 14:06:37.101 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 16464 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:06:37.105 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:06:37.105 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:06:43.935 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.263 seconds (JVM running for 8.641)
+2026-03-03 14:10:46.537 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 16788 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:10:46.542 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:10:46.546 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:10:53.940 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.848 seconds (JVM running for 9.278)
+2026-03-03 14:26:52.306 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 1368 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:26:52.312 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:26:52.314 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:27:00.765 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.901 seconds (JVM running for 10.271)
+2026-03-03 14:30:14.409 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 11348 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:30:14.413 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:30:14.414 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:30:19.923 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.898 seconds (JVM running for 7.081)
+2026-03-03 14:32:13.802 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 18036 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:32:13.807 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:32:13.809 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:32:19.205 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 5.778 seconds (JVM running for 6.829)
+2026-03-03 14:40:56.425 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 12308 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:40:56.429 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:40:56.430 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:41:02.557 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.52 seconds (JVM running for 7.633)
+2026-03-03 14:53:06.365 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 15080 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:53:06.370 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:53:06.371 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:53:13.650 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.883 seconds (JVM running for 9.785)
+2026-03-03 14:56:21.113 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 5256 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 14:56:21.117 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 14:56:21.118 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 14:56:29.685 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.139 seconds (JVM running for 10.856)
+2026-03-03 15:11:39.183 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 10552 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 15:11:39.188 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 15:11:39.189 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 15:11:48.959 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 10.271 seconds (JVM running for 11.816)
+2026-03-03 15:14:06.680 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 15772 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 15:14:06.685 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 15:14:06.686 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 15:14:15.414 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.226 seconds (JVM running for 10.674)
+2026-03-03 15:17:33.663 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 17604 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 15:17:33.667 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 15:17:33.668 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 15:17:41.631 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.46 seconds (JVM running for 9.895)
+2026-03-03 15:25:18.275 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 5092 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 15:25:18.281 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 15:25:18.283 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 15:25:30.164 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 12.46 seconds (JVM running for 14.559)
+2026-03-03 15:27:34.688 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 4736 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 15:27:34.694 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 15:27:34.696 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 15:27:48.996 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 14.822 seconds (JVM running for 16.359)
+2026-03-03 15:29:48.180 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.10 on Vyshnavi24 with PID 22376 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 15:29:48.185 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 15:29:48.186 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 15:30:02.432 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 14.804 seconds (JVM running for 16.212)
+2026-03-03 15:34:03.360 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 25.0.2 on Vyshnavi24 with PID 12152 (C:\projects\revhire\target\classes started by LENOVO in C:\projects\revhire)
+2026-03-03 15:34:03.367 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-03 15:34:03.369 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-03 15:34:11.417 [restartedMain] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 8.51 seconds (JVM running for 10.106)
+2026-03-07 09:52:32.972 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.9 on Riyaz with PID 4600 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\classes started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 09:52:32.976 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 09:52:32.976 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 09:52:47.393 [restartedMain] INFO  com.revhire.RevHireApplication - Starting RevHireApplication using Java 21.0.9 on Riyaz with PID 15232 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\classes started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 09:52:47.396 [restartedMain] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 09:52:47.397 [restartedMain] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 09:54:15.666 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 21476 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 09:54:15.669 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 09:54:15.670 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 09:54:36.083 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 5832 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 09:54:36.088 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 09:54:36.089 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 09:57:30.108 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 2224 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 09:57:30.112 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 09:57:30.113 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 09:57:36.461 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.794 seconds (JVM running for 8.2)
+2026-03-07 10:12:56.203 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 23032 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 10:12:56.205 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 10:12:56.206 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 10:14:37.515 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 4992 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 10:14:37.518 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 10:14:37.519 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 10:14:44.039 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.925 seconds (JVM running for 8.187)
+2026-03-07 10:23:16.398 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 19872 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 10:23:16.403 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 10:23:16.405 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 10:23:25.861 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 10.167 seconds (JVM running for 12.259)
+2026-03-07 10:37:54.586 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 22956 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 10:37:54.593 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 10:37:54.595 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 10:38:06.552 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 12.748 seconds (JVM running for 15.16)
+2026-03-07 10:48:59.702 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 27380 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 10:48:59.707 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 10:48:59.708 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 10:49:08.957 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.901 seconds (JVM running for 12.069)
+2026-03-07 11:03:45.220 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 5368 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 11:03:45.225 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 11:03:45.228 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 11:03:53.951 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 9.293 seconds (JVM running for 11.069)
+2026-03-07 11:22:59.844 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 18844 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 11:22:59.846 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 11:22:59.846 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 11:40:44.339 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 20848 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 11:40:44.343 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 11:40:44.346 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 11:40:50.840 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 7.018 seconds (JVM running for 8.296)
+2026-03-07 11:45:10.928 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 20176 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 11:45:10.931 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 11:45:10.933 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
+2026-03-07 11:45:16.972 [main] INFO  com.revhire.RevHireApplication - Started RevHireApplication in 6.438 seconds (JVM running for 7.709)
+2026-03-07 11:48:52.169 [main] INFO  com.revhire.RevHireApplication - Starting RevHireApplication v1.0.0 using Java 21.0.9 on Riyaz with PID 13476 (C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire\target\revhire-1.0.0.jar started by shaik in C:\Users\shaik\OneDrive\Documents\Tech\revhire-final\revhire)
+2026-03-07 11:48:52.173 [main] DEBUG com.revhire.RevHireApplication - Running with Spring Boot v2.7.0, Spring v5.3.20
+2026-03-07 11:48:52.175 [main] INFO  com.revhire.RevHireApplication - The following 1 profile is active: "oracle"
